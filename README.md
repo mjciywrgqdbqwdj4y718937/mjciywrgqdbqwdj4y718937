@@ -1,7 +1,7 @@
-<img src="assets/banner.png" alt="止川 ZHICHUAN — 把想法，做成会跑的产品。" width="100%" />
+﻿<img src="assets/banner.png" alt="止川 ZHICHUAN — 把想法，做成会跑的产品。" width="100%" />
 
 **独立创意工程师 · 把想法，做成会跑的产品。**  
-[作品集](http://101.37.64.151:8090/) · [全部源码](https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works) · [邮箱](mailto:m18030472539@163.com) · 微信 `18030472539`
+[作品集](https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/) · [全部源码](https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works) · [邮箱](mailto:m18030472539@163.com) · 微信 `18030472539`
 
 ---
 
@@ -58,7 +58,8 @@
 
 - **微信**：`18030472539`
 - **邮箱**：`m18030472539@163.com`
-- **作品集**：<http://101.37.64.151:8090/>
+- **作品集**：<https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/>（GitHub Pages · 免费 HTTPS · 免备案）`n- **阿里云镜像**：<http://101.37.64.151:8090/>
 - **GitHub**：[止川](https://github.com/mjciywrgqdbqwdj4y718937)
 
 > 2026 · 开放商业合作 · 网页产品 / 品牌视觉 / 动态影像 / AI 3D
+
